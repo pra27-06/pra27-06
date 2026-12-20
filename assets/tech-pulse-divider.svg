@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 20" width="1200" height="20" role="img" aria-label="Animated circuit divider">
+  <defs>
+    <linearGradient id="divBase" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0" />
+      <stop offset="20%" stop-color="#1e293b" stop-opacity="1" />
+      <stop offset="80%" stop-color="#1e293b" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="pulseGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="1" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="20" y="9" width="1160" height="2" fill="url(#divBase)" />
+  <rect x="-180" y="8" width="220" height="4" rx="2" fill="url(#pulseGlow)">
+    <animate attributeName="x" values="-220;1220" dur="3.6s" repeatCount="indefinite" />
+  </rect>
+  <circle cx="600" cy="10" r="3.5" fill="#22d3ee" opacity="0.8" />
+</svg>

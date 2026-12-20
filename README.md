@@ -21,7 +21,7 @@
 <p>
   <a href="#-flagship-system--topio">Flagship: Topio</a> &nbsp;•&nbsp;
   <a href="#-featured-engineering-systems">Featured Systems</a> &nbsp;•&nbsp;
-  <a href="#-complete-18-repository-index">All 18 Repositories</a> &nbsp;•&nbsp;
+  <a href="#-complete-project--systems-portfolio">All Projects</a> &nbsp;•&nbsp;
   <a href="#-experience-leadership--honors">Experience &amp; Honors</a> &nbsp;•&nbsp;
   <a href="#-toolbelt--architecture">Toolbelt</a> &nbsp;•&nbsp;
   <a href="#-github-telemetry">GitHub Telemetry</a>
@@ -58,7 +58,7 @@ I build **deterministic, production-minded software** where AI pipelines are bac
   </a>
 </div>
 
-> **Live Production App:** [topio.vercel.app](https://topio.vercel.app) &nbsp;|&nbsp; **Repository:** [pra27-06/Topio](https://github.com/pra27-06/Topio)  
+> **Live Production App:** [topio.vercel.app](https://topio.vercel.app) &nbsp;|&nbsp; **Source:** Private Production Codebase  
 > *"From PDFs to full-marks thinking — your syllabus in, your study system out."*
 
 **Topio** is not a generic chat wrapper over a PDF upload button. It is a **modular-monolith AI academic document pipeline** built for **CBSE Classes 6–12**, **UG / B.Tech learners**, and **coaching institutes** — transforming raw study PDFs into validated, diagram-resolved, multi-format learning assets.
@@ -82,7 +82,7 @@ flowchart LR
 | :--- | :--- |
 | **Multi-PDF & Figure Engine** | Ingests up to **10 PDFs per request (25 MB/file)** using **PyMuPDF**, extracting page-aware context, cropping native figures into a tracked **diagram manifest**, and resolving source diagrams directly into generated outputs. |
 | **Hybrid Multi-Model Router** | Provider abstraction routing **School Notes & Cheat Sheets** to OpenAI (`gpt-4o-mini`) in hybrid mode and **CBSE Papers, College Notes & Assignment Solutions** to **Google Gemini** (`gemini-3-flash-preview`), with automatic Gemini fallback on supported OpenAI failures. |
-| **Schema Contracts & Repair** | Enforces typed **Pydantic v2** document contracts (`SCHEMA_CONTRACT.md`) with task-specific validators (such as CBSE total-marks checks) and a targeted **auto-repair pass** when a model response fails validation. |
+| **Schema Contracts & Repair** | Enforces typed **Pydantic v2** document contracts with task-specific validators (such as CBSE total-marks checks) and a targeted **auto-repair pass** when a model response fails validation. |
 | **Cost-Aware Cache & Quotas** | Computes deterministic hashes across source PDFs and generation settings for **cache-first reuse**, decouples generation from re-export, and enforces atomic daily credits via PostgreSQL RPC (`consume_daily_credit`). |
 | **Multi-Format Renderers** | Renders **3 adaptive document themes** (`classes_6_8`, `classes_9_12`, `college`) into **PDF & PNG** (Playwright + Chromium + Jinja2 + **KaTeX**) and **PPTX** (`python-pptx`) in both **English** and **Hinglish**. |
 
@@ -93,7 +93,7 @@ flowchart LR
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛰️ <a href="https://github.com/pra27-06/satquery">SatQuery AI</a> — Earth Observation Intelligence</h3>
+      <h3>🛰️ SatQuery AI — Earth Observation Intelligence</h3>
       <p>
         <a href="https://satquery-coral.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Vercel-000000?style=flat-square&logo=vercel" alt="SatQuery Live" /></a>
         <img src="https://img.shields.io/badge/SIH_2026-ISRO_SIH26167-0ea5e9?style=flat-square" alt="SIH 2026" />
@@ -106,9 +106,8 @@ flowchart LR
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🌱 <a href="https://github.com/pra27-06/ecobite">EcoBite AI</a> — Sustainable Campus Nutrition</h3>
+      <h3>🌱 EcoBite AI — Sustainable Campus Nutrition</h3>
       <p>
-        <a href="https://pra27-06.github.io/ecobite/"><img src="https://img.shields.io/badge/Live-GitHub_Pages-22c55e?style=flat-square&logo=github" alt="EcoBite GH Pages" /></a>
         <a href="https://ecobite-ai.web.app/"><img src="https://img.shields.io/badge/Live-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="EcoBite Firebase" /></a>
         <img src="https://img.shields.io/badge/MAITRON-Top_13_Finalist-f59e0b?style=flat-square" alt="MAITRON Top 13" />
       </p>
@@ -121,7 +120,7 @@ flowchart LR
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/pra27-06/Ask_AI">AskAI</a> — Multimodal Chat &amp; Document Engine</h3>
+      <h3>⚡ AskAI — Multimodal Chat &amp; Document Engine</h3>
       <p>
         <img src="https://img.shields.io/badge/React_19-Vite_8-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
         <img src="https://img.shields.io/badge/Express_5-SQLite-000000?style=flat-square&logo=express" alt="Express 5" />
@@ -134,7 +133,7 @@ flowchart LR
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🏛️ <a href="https://github.com/pra27-06/WebVision2.0">Setu (NSP Direct)</a> — GovTech Scholarship UX</h3>
+      <h3>🏛️ Setu (NSP Direct) — GovTech Scholarship UX</h3>
       <p>
         <img src="https://img.shields.io/badge/Next.js_16-React_19-111827?style=flat-square&logo=nextdotjs" alt="Next.js 16" />
         <img src="https://img.shields.io/badge/Edge_CV-Laplacian_+_OCR-06B6D4?style=flat-square" alt="Edge CV" />
@@ -147,7 +146,7 @@ flowchart LR
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔗 <a href="https://github.com/pra27-06/profilio">Profilio</a> — Privacy-First Link Hub &amp; Studio</h3>
+      <h3>🔗 Profilio — Privacy-First Link Hub &amp; Studio</h3>
       <p>
         <img src="https://img.shields.io/badge/React_19-TypeScript_5.8-3178C6?style=flat-square&logo=typescript" alt="TS" />
         <img src="https://img.shields.io/badge/Express_5-SQLite3_·_JWT-003B57?style=flat-square" alt="SQLite" />
@@ -173,61 +172,61 @@ flowchart LR
 
 <img src="./assets/tech-pulse-divider.svg" alt="divider" width="100%" />
 
-## `04 //` Complete 18-Repository Index
+## `04 //` Complete Project &amp; Systems Portfolio
 
-Every single public repository on [`github.com/pra27-06`](https://github.com/pra27-06?tab=repositories), audited and categorized by engineering domain:
+Every major system, hackathon build, academic platform, and engineering foundation I have built:
 
 <details open>
-<summary><strong>🤖 AI, Multimodal &amp; Intelligent Web Platforms (6 Repositories)</strong></summary>
+<summary><strong>🤖 AI, Multimodal &amp; Intelligent Web Platforms</strong></summary>
 <br />
 
-| Repository | Stack | Engineering Summary &amp; Links |
+| Project | Stack | Engineering Summary &amp; Live Links |
 | :--- | :--- | :--- |
-| [**Topio**](https://github.com/pra27-06/Topio) | `Next.js 15` `FastAPI` `PyMuPDF` `Supabase` `OpenAI` `Gemini` | Flagship AI academic workspace converting up to 10 PDFs/request into validated Notes, Cheat Sheets, CBSE Papers &amp; Assignment Solutions (`PDF`/`PPTX`/`PNG`). [Live App](https://topio.vercel.app) |
-| [**satquery**](https://github.com/pra27-06/satquery) | `Python` `FastAPI` `OpenCV` `NumPy` `React` `TanStack Query` | ISRO SIH26167 Earth Observation platform auto-detecting Optical vs. SAR Radar imagery and running 5 physical/spectral tools in &lt;300ms on CPU. [Live App](https://satquery-coral.vercel.app) |
-| [**ecobite**](https://github.com/pra27-06/ecobite) | `React 19` `TypeScript` `Tailwind` `Firebase` `Gemini Vision` | Dual Student &amp; Canteen Manager sustainable nutrition platform with Gemini 1.5 Flash menu OCR, draft isolation, QR menus, and category-locked Smart Swaps. [GH Pages](https://pra27-06.github.io/ecobite/) · [Firebase](https://ecobite-ai.web.app/) |
-| [**Ask_AI**](https://github.com/pra27-06/Ask_AI) | `React 19` `Vite 8` `Tailwind v4` `Express 5` `SQLite` `Gemini 2.5` | Full-stack multimodal AI assistant with Prompt Enhancer, Vision Q&amp;A, PDF text extraction (`pdf-parse` v2), magic-byte validation, and rate limiting. |
-| [**WebVision2.0**](https://github.com/pra27-06/WebVision2.0) | `Next.js 16` `React 19` `TypeScript` `pdf-lib` `tesseract.js` | **Setu (NSP Direct)** — GovTech prototype solving National Scholarship Portal friction via deterministic eligibility rules, SLA tracker, and client-side Laplacian blur/compression checks. |
-| [**profilio**](https://github.com/pra27-06/profilio) | `React 19` `TypeScript` `Express 5` `SQLite3` `JWT` `Bcrypt` | Full-stack Linktree-style hub with Friend-Only Private Mode, Google OAuth 2.0, Multer uploads, QR modals, click analytics, and live GitHub/Reddit/YouTube/IG sync. |
+| **Topio** | `Next.js 15` `FastAPI` `PyMuPDF` `Supabase` `OpenAI` `Gemini` | Flagship AI academic workspace converting up to 10 PDFs/request into validated Notes, Cheat Sheets, CBSE Papers &amp; Assignment Solutions (`PDF`/`PPTX`/`PNG`). [Live App](https://topio.vercel.app) |
+| **SatQuery AI** | `Python` `FastAPI` `OpenCV` `NumPy` `React` `TanStack Query` | ISRO SIH26167 Earth Observation platform auto-detecting Optical vs. SAR Radar imagery and running 5 physical/spectral tools in &lt;300ms on CPU. [Live App](https://satquery-coral.vercel.app) |
+| **VendorShield AI** | `Next.js 15` `TypeScript` `FastAPI` `Pydantic v2` `SQLAlchemy` `TinyFish` | HackIIITD 2026 National Finalist (Top 180 / 2,000+ Teams) vendor due-diligence engine with Modulo-36 GSTIN checks, fail-closed gates, and SHA-256 audit trails. |
+| **EcoBite AI (Campus Edition)** | `React 19` `TypeScript` `Tailwind` `Firebase` `Gemini Vision` | Dual Student &amp; Canteen Manager sustainable nutrition platform with Gemini 1.5 Flash menu OCR, draft isolation, QR menus, and category-locked Smart Swaps. [Live App](https://ecobite-ai.web.app/) |
+| **AskAI** | `React 19` `Vite 8` `Tailwind v4` `Express 5` `SQLite` `Gemini 2.5` | Full-stack multimodal AI assistant with Prompt Enhancer, Vision Q&amp;A, PDF text extraction (`pdf-parse` v2), magic-byte validation, and rate limiting. |
+| **Setu (`WebVision2.0`)** | `Next.js 16` `React 19` `TypeScript` `pdf-lib` `tesseract.js` | GovTech prototype solving National Scholarship Portal friction via deterministic eligibility rules, SLA tracker, and client-side Laplacian blur/compression checks. |
+| **Profilio** | `React 19` `TypeScript` `Express 5` `SQLite3` `JWT` `Bcrypt` | Full-stack Linktree-style hub with Friend-Only Private Mode, Google OAuth 2.0, Multer uploads, QR modals, click analytics, and live GitHub/Reddit/YouTube/IG sync. |
 
 </details>
 
 <details open>
-<summary><strong>⚙️ Real-Time Systems, Debugging &amp; C++17 OOP Architecture (4 Repositories)</strong></summary>
+<summary><strong>⚙️ Real-Time Systems, Debugging &amp; C++17 OOP Architecture</strong></summary>
 <br />
 
-| Repository | Stack | Engineering Summary &amp; Links |
+| Project | Stack | Engineering Summary &amp; Live Links |
 | :--- | :--- | :--- |
-| [**gym**](https://github.com/pra27-06/gym) | `React 19` `Vite` `Express 5` `better-sqlite3` `Socket.IO` `JWT` | **GYMFLOW** — Real-time gym slot booking &amp; turnstile pass system using SQLite transactions (zero race conditions), FIFO waitlists, 6-char hex check-in codes, WebSocket seat sync, and 8 automated test suites. [Live App](https://gymflow-htdo.onrender.com) |
-| [**canteen-chaos**](https://github.com/pra27-06/canteen-chaos) | `Node.js` `Express 4` `Vanilla JS` `CSS3` | **Byte Challenge '26** debugging submission: diagnosed, fixed, and documented 10 full-stack bugs (`CC-01`–`CC-10` — stacking contexts, theme contrast, sticky `overflow-x: clip`, atomic stock checks, cancellation stock restoration, coupon expiry, pagination, sorting) + wrote `test-backend-bugs.js` &amp; `test-frontend-css.js`. |
-| [**detective**](https://github.com/pra27-06/detective) | `Standard C++17` `OOP` `STL` `MinGW g++` | **CASE CLOSED** — Dependency-free terminal forensic mystery simulator implementing an abstract `Character` hierarchy (`Detective`, `Suspect`, `Witness`), `ClueBoard`, `GameEngine`, `SaveManager`, 3 multi-suspect mysteries, UML class diagram, and OOP viva documentation. |
-| [**tic-tac-toe**](https://github.com/pra27-06/tic-tac-toe) | `HTML5` `CSS3` `JavaScript` `Web Audio API` `GitHub Actions` | **Kawaii Arcade** — Multi-game web arcade featuring **Zero Kata** (powered by depth-evaluated unbeatable **Minimax** AI), **1P/2P/3P Stone Paper Scissor Battle Royale**, **Baby Memory Match**, and synthesized procedural audio. [Play Live](https://pra27-06.github.io/tic-tac-toe/) |
+| **GymFlow** | `React 19` `Vite` `Express 5` `better-sqlite3` `Socket.IO` `JWT` | Real-time gym slot booking &amp; turnstile pass system using SQLite transactions (zero race conditions), FIFO waitlists, 6-char hex check-in codes, WebSocket seat sync, and 8 automated test suites. [Live App](https://gymflow-htdo.onrender.com) |
+| **Canteen Chaos** | `Node.js` `Express 4` `Vanilla JS` `CSS3` | Byte Challenge '26 debugging submission: diagnosed, fixed, and documented 10 full-stack bugs (`CC-01`–`CC-10` — stacking contexts, theme contrast, sticky `overflow-x: clip`, atomic stock checks, cancellation stock restoration, coupon expiry, pagination, sorting) + automated regression tests. |
+| **Case Closed (Detective Sim)** | `Standard C++17` `OOP` `STL` `MinGW g++` | Dependency-free terminal forensic mystery simulator implementing an abstract `Character` hierarchy (`Detective`, `Suspect`, `Witness`), `ClueBoard`, `GameEngine`, `SaveManager`, 3 multi-suspect mysteries, UML class diagram, and OOP viva documentation. |
+| **Kawaii Arcade** | `HTML5` `CSS3` `JavaScript` `Web Audio API` | Multi-game web arcade featuring **Zero Kata** (powered by depth-evaluated unbeatable **Minimax** AI), **1P/2P/3P Stone Paper Scissor Battle Royale**, **Baby Memory Match**, and synthesized procedural audio. |
 
 </details>
 
 <details open>
-<summary><strong>📘 Academic EdTech, Interactive Study Systems &amp; Creative Web (3 Repositories)</strong></summary>
+<summary><strong>📘 Academic EdTech, Interactive Study Systems &amp; Creative Web</strong></summary>
 <br />
 
-| Repository | Stack | Engineering Summary &amp; Links |
+| Project | Stack | Engineering Summary &amp; Live Links |
 | :--- | :--- | :--- |
-| [**discrete_maths**](https://github.com/pra27-06/discrete_maths) | `React 19` `TypeScript` `Tailwind v4` `Express 4` `Gemini API` | **CIC-205 Complete 10 CGPA Prep Booklet** — 35/35 syllabus modules, 73 solved 2023–2025 GGSIPU PYQs, 21 custom interactive SVG diagrams (K-Maps, Hasse lattices, Euler/Hamiltonian/Dijkstra/BFS/DFS), Hinglish AI tutor, 112+ progress checkpoints, and A4 PDF booklet export. |
-| [**dlcd**](https://github.com/pra27-06/dlcd) | `React 19` `TypeScript` `Tailwind v4` `Express 4` `Gemini API` | **ECC-207 DLCD 1-Day Crashpad** — Interactive Digital Logic &amp; Computer Design exam system covering all 4 units, PYQ markschemes, interactive digital logic labs, and custom circuit diagram renderers in Hinglish. |
-| [**Baby**](https://github.com/pra27-06/Baby) | `Next.js 16` `React 19` `TypeScript` `Framer Motion` `Web Audio` | **Pip the Skull Baby · Junior Dream Engineer** — Track 1 submission for haX.baby hackathon featuring a synthesized Web Audio pentatonic music box, SVG delivery radar, sparkle cursor trail, `localStorage` guestbook, and chaos mode. [Live App](https://baby-six-green.vercel.app) |
+| **Discrete Mathematics (`CIC-205`)** | `React 19` `TypeScript` `Tailwind v4` `Express 4` `Gemini API` | Complete Exam Prep Booklet covering 35/35 syllabus modules, 73 solved 2023–2025 GGSIPU PYQs, 21 custom interactive SVG diagrams (K-Maps, Hasse lattices, Euler/Hamiltonian/Dijkstra/BFS/DFS), Hinglish AI tutor, 112+ progress checkpoints, and A4 PDF booklet export. |
+| **DLCD (`ECC-207`) Crashpad** | `React 19` `TypeScript` `Tailwind v4` `Express 4` `Gemini API` | Interactive Digital Logic &amp; Computer Design exam system covering all 4 units, PYQ markschemes, interactive digital logic labs, and custom circuit diagram renderers in Hinglish. |
+| **Pip the Skull Baby** | `Next.js 16` `React 19` `TypeScript` `Framer Motion` `Web Audio` | Track 1 submission for haX.baby hackathon featuring a synthesized Web Audio pentatonic music box, SVG delivery radar, sparkle cursor trail, `localStorage` guestbook, and chaos mode. [Live App](https://baby-six-green.vercel.app) |
 
 </details>
 
 <details>
-<summary><strong>🧱 C++ DSA Foundations &amp; Initialized Project Workspaces (5 Repositories)</strong></summary>
+<summary><strong>🧱 C++ DSA &amp; Earlier Hackathon Foundations</strong></summary>
 <br />
 
-| Repository | Stack | Engineering Summary |
+| Project | Stack | Engineering Summary |
 | :--- | :--- | :--- |
-| [**array-max-min-function**](https://github.com/pra27-06/array-max-min-function) | `C++` `STL` | Foundational C++ DSA utility computing array minimum and maximum elements via modular `getmin`/`getmax` functions and STL comparators. |
-| [**DSA-ARRAY-BASICS-**](https://github.com/pra27-06/DSA-ARRAY-BASICS-) | `C++` | Early C++ Data Structures &amp; Algorithms repository covering static array initialization, traversal, and input/output fundamentals. |
-| [**seaCID_SIH**](https://github.com/pra27-06/seaCID_SIH) | `Git Workspace` | Smart India Hackathon (SIH) project workspace initializer. |
-| [**dm**](https://github.com/pra27-06/dm) | `Git Workspace` | Initialized Discrete Mathematics study repository (evolved and shipped in full inside [`discrete_maths`](https://github.com/pra27-06/discrete_maths)). |
-| [**vid**](https://github.com/pra27-06/vid) | `Git Workspace` | Initialized media and video experimentation workspace. |
+| **C++ DSA Fundamentals** | `C++` `STL` | Foundational C++ Data Structures &amp; Algorithms modules covering array traversal, initialization, and modular `getmin`/`getmax` extrema algorithms. |
+| **Multi-Modal AI Damage Claim System** | `Python` `Gemini 1.5 Flash` `CSV` | Orchestra Hackathon prototype processing CSV claim datasets and uploaded vehicle/property images into structured claim decisions. |
+| **Rural Healthcare Triage Assistant** | `Python` `LLMs` `Speech-to-Text` `GPS API` | HackWithMAIT 6.0 multilingual voice/text symptom triage and GPS-enabled clinic recommendation assistant aligned with UN SDG 3. |
+| **Unified AI Healthcare Ecosystem** | `AI/ML` `Workflow Design` | Fish Tank 2.0 (Startup Sphere MAIT) concept integrating emergency triage, ambulance routing, and prescription digitization. |
 
 </details>
 
@@ -250,8 +249,7 @@ Every single public repository on [`github.com/pra27-06`](https://github.com/pra
 - 🏆 **HackIIITD 2026 (Esya, IIIT Delhi)** — **National Finalist (Top 180 / 2,000+ Teams)** for *VendorShield AI* *(Oct 2026)*
 - 🏆 **MAITRON Hackathon (ISTE Society, MAIT)** — **Top 13 Finalist** for *EcoBite AI (Campus Edition)* *(Sept 2026)*
 - 🌍 **GirlScript Summer of Code (GSSoC '25)** — **Selected Open-Source Contributor** *(2025)*
-- 🚀 **Earlier Hackathon Prototypes:** *Multi-Modal AI Damage Claim System* (Orchestra Hackathon · Python + Gemini 1.5 Flash), *Rural Healthcare Triage Assistant* (HackWithMAIT 6.0 · Multilingual LLM + GPS Clinics), *Unified AI Healthcare Ecosystem* (Fish Tank 2.0, Startup Sphere MAIT)
-- 🎓 **Education & Community:** **B.Tech CSE @ MAIT, New Delhi** (2025–2029) · Member, **IOSD Society**
+- 🎓 **Education &amp; Community:** **B.Tech CSE @ MAIT, New Delhi** (2025–2029) · Member, **IOSD Society**
 
 <img src="./assets/tech-pulse-divider.svg" alt="divider" width="100%" />
 
@@ -277,18 +275,10 @@ Every single public repository on [`github.com/pra27-06`](https://github.com/pra
 ## `07 //` GitHub Telemetry
 
 <div align="center">
-  <img src="./assets/github-telemetry-hud.svg" alt="GitHub Telemetry HUD" width="100%" />
-</div>
+
+<img src="./assets/github-telemetry-hud.svg" alt="GitHub Telemetry HUD" width="100%" />
 
 <br />
-
-<div align="center">
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=pra27-06&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1120&title_color=22d3ee&icon_color=a78bfa&text_color=cbd5e1" alt="Prachi's GitHub Stats" height="175" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pra27-06&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1120&title_color=22d3ee&text_color=cbd5e1" alt="Top Languages" height="175" />
-</p>
 
 <p>
   <img src="https://streak-stats.demolab.com?user=pra27-06&theme=tokyonight&hide_border=true&background=0b1120&ring=22d3ee&fire=a78bfa&currStreakLabel=22d3ee" alt="GitHub Streak" />

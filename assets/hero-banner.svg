@@ -107,7 +107,7 @@
     <!-- Top Terminal Prompt Bar -->
     <text x="48" y="54" fill="#38bdf8" font-size="13" class="mono">pra27-06@github</text>
     <text x="174" y="54" fill="#64748b" font-size="13" class="mono">:~$</text>
-    <text x="206" y="54" fill="#cbd5e1" font-size="13" class="mono">./init_engineer_profile.sh --verify-all-repos</text>
+    <text x="206" y="54" fill="#cbd5e1" font-size="13" class="mono">./init_engineer_profile.sh --mode=production</text>
     <rect x="572" y="42" width="8" height="14" fill="#22d3ee" class="blink" />
 
     <!-- Main Name -->
@@ -136,7 +136,7 @@
     <!-- Bottom Live Telemetry Status -->
     <circle cx="56" cy="246" r="4.5" fill="#10b981" class="pulse" />
     <text x="70" y="250" fill="#94a3b8" font-size="13" class="mono">
-      ONLINE  ·  18 Public Repos  ·  Multi-Model AI, FastAPI, Next.js 15, C++17 &amp; Cloud Systems
+      ONLINE  ·  18+ Engineered Projects  ·  Multi-Model AI, FastAPI, Next.js 15, C++17 &amp; Cloud Systems
     </text>
   </g>
 </svg>

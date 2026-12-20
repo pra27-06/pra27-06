@@ -60,9 +60,9 @@
     <!-- Card 2 -->
     <g transform="translate(219, 86)">
       <rect x="0" y="0" width="174" height="112" rx="12" fill="#0b1120" fill-opacity="0.88" stroke="#8b5cf6" stroke-opacity="0.4" stroke-width="1.2" />
-      <text x="14" y="24" fill="#ddd6fe" font-size="10.5" font-weight="700" class="mono">REPOSITORIES</text>
-      <text x="14" y="62" fill="#f8fafc" font-size="32" font-weight="800" class="sans">19</text>
-      <text x="14" y="82" fill="#94a3b8" font-size="11" class="mono">18 Project Repos</text>
+      <text x="14" y="24" fill="#ddd6fe" font-size="10.5" font-weight="700" class="mono">SHIPPED SYSTEMS</text>
+      <text x="14" y="62" fill="#f8fafc" font-size="32" font-weight="800" class="sans">18+</text>
+      <text x="14" y="82" fill="#94a3b8" font-size="11" class="mono">Private Codebases</text>
       <text x="14" y="98" fill="#a78bfa" font-size="11" class="mono">6 Live Deployments</text>
       <rect x="132" y="34" width="6" height="28" rx="2" fill="#8b5cf6" />
       <rect x="142" y="42" width="6" height="20" rx="2" fill="#22d3ee" />
@@ -88,7 +88,7 @@
     </g>
 
     <!-- Language Spectrum Section -->
-    <text x="32" y="228" fill="#94a3b8" font-size="11.5" font-weight="700" class="mono" letter-spacing="1.2">LANGUAGE SPECTRUM (VERIFIED ACROSS PUBLIC REPOS)</text>
+    <text x="32" y="228" fill="#94a3b8" font-size="11.5" font-weight="700" class="mono" letter-spacing="1.2">LANGUAGE SPECTRUM (ACROSS ENGINEERING PROJECTS)</text>
     <g clip-path="url(#barClip)">
       <rect x="32.00" y="242" width="313.32" height="12" fill="#3b82f6" /><rect x="345.32" y="242" width="227.13" height="12" fill="#facc15" /><rect x="572.44" y="242" width="153.90" height="12" fill="#22d3ee" /><rect x="726.34" y="242" width="18.25" height="12" fill="#f472b6" /><rect x="744.60" y="242" width="12.51" height="12" fill="#a78bfa" /><rect x="757.11" y="242" width="10.89" height="12" fill="#fb923c" />
       <rect x="-140" y="242" width="140" height="12" fill="#ffffff" fill-opacity="0.32">

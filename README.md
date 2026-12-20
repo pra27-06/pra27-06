@@ -33,7 +33,7 @@
 
 ## `01 // whoami` — Engineering Profile
 
-I am **Prachi Bhalla**, a **Full-Stack Software Developer & AI Systems Engineer** pursuing **B.Tech in Computer Science & Engineering** at **Maharaja Agrasen Institute of Technology (MAIT), New Delhi** (**CGPA: 9.33 / 10.0**, Class of 2029).
+I am **Prachi Bhalla**, a **Full-Stack Software Developer & AI Systems Engineer** pursuing **B.Tech in Computer Science & Engineering** at **Maharaja Agrasen Institute of Technology (MAIT), New Delhi** (Class of 2029).
 
 I build **deterministic, production-minded software** where AI pipelines are backed by strict schemas, validation gates, caching, and clean full-stack architecture — spanning **multi-model LLM routers**, **satellite remote sensing (Optical + SAR)**, **client-side computer vision**, **real-time WebSocket systems**, **C++17 OOP engines**, and **interactive academic tools**.
 
@@ -251,7 +251,7 @@ Every single public repository on [`github.com/pra27-06`](https://github.com/pra
 - 🏆 **MAITRON Hackathon (ISTE Society, MAIT)** — **Top 13 Finalist** for *EcoBite AI (Campus Edition)* *(Sept 2026)*
 - 🌍 **GirlScript Summer of Code (GSSoC '25)** — **Selected Open-Source Contributor** *(2025)*
 - 🚀 **Earlier Hackathon Prototypes:** *Multi-Modal AI Damage Claim System* (Orchestra Hackathon · Python + Gemini 1.5 Flash), *Rural Healthcare Triage Assistant* (HackWithMAIT 6.0 · Multilingual LLM + GPS Clinics), *Unified AI Healthcare Ecosystem* (Fish Tank 2.0, Startup Sphere MAIT)
-- 🎓 **Academic Standing:** **B.Tech CSE @ MAIT, New Delhi** (`9.33 / 10.0 CGPA`) · Member, **IOSD Society**
+- 🎓 **Education & Community:** **B.Tech CSE @ MAIT, New Delhi** (2025–2029) · Member, **IOSD Society**
 
 <img src="./assets/tech-pulse-divider.svg" alt="divider" width="100%" />
 

@@ -23,7 +23,7 @@
   <a href="#-featured-engineering-systems">Featured Systems</a> &nbsp;•&nbsp;
   <a href="#-complete-18-repository-index">All 18 Repositories</a> &nbsp;•&nbsp;
   <a href="#-experience-leadership--honors">Experience &amp; Honors</a> &nbsp;•&nbsp;
-  <a href="#-architecture--tech-stack">Tech Stack</a> &nbsp;•&nbsp;
+  <a href="#-toolbelt--architecture">Toolbelt</a> &nbsp;•&nbsp;
   <a href="#-github-telemetry">GitHub Telemetry</a>
 </p>
 
@@ -255,7 +255,13 @@ Every single public repository on [`github.com/pra27-06`](https://github.com/pra
 
 <img src="./assets/tech-pulse-divider.svg" alt="divider" width="100%" />
 
-## `06 //` Architecture &amp; Tech Stack
+## `06 //` Toolbelt &amp; Architecture
+
+<div align="center">
+  <img src="./assets/toolbelt-constellation.svg" alt="Engineering Toolbelt Constellation" width="100%" />
+</div>
+
+<br />
 
 | Layer | Technologies Used in Production &amp; Hackathons |
 | :--- | :--- |
@@ -269,6 +275,12 @@ Every single public repository on [`github.com/pra27-06`](https://github.com/pra
 <img src="./assets/tech-pulse-divider.svg" alt="divider" width="100%" />
 
 ## `07 //` GitHub Telemetry
+
+<div align="center">
+  <img src="./assets/github-telemetry-hud.svg" alt="GitHub Telemetry HUD" width="100%" />
+</div>
+
+<br />
 
 <div align="center">
 
